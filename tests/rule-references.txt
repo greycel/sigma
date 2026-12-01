@@ -3824,3 +3824,15 @@ https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/se
 https://anydesk.com/en/changelog/windows
 https://www.elastic.co/guide/en/security/7.17/prebuilt-rule-0-16-1-scheduled-task-execution-at-scale-via-gpo.html
 https://www.virustotal.com/gui/file/b4b1fc65f87b3dcfa35e2dbe8e0a34ad9d8a400bec332025c0a2e200671038aa/behavior
+https://thehackernews.com/2024/03/github-rolls-out-default-secret.html
+https://microsoft.github.io/Threat-Matrix-for-Kubernetes/techniques/Privileged%20container/
+https://www.huntress.com/blog/attacking-mssql-servers
+https://www.bleepingcomputer.com/news/security/hackers-exploit-windows-smartscreen-flaw-to-drop-darkgate-malware/
+https://www.sentinelone.com/blog/detecting-dsrm-account-misconfigurations/
+https://learn.microsoft.com/en-us/windows/client-management/mdm/policy-csp-windowsai#disableaidataanalysis
+https://github.com/redcanaryco/atomic-red-team/blob/master/atomics/T1562.004/T1562.004.md#atomic-test-24---set-a-firewall-rule-using-new-netfirewallrule
+https://web.archive.org/web/20220422215221/https://twitter.com/malware_traffic/status/1517622327000846338
+https://cyber.wtf/2023/12/06/the-csharp-streamer-rat/
+https://blog.talosintelligence.com/gophish-powerrat-dcrat/
+https://www.deepwatch.com/labs/customer-advisory-fortios-ssl-vpn-vulnerability-cve-2022-42475-exploited-in-the-wild/
+https://www.loobins.io/binaries/hdiutil/
